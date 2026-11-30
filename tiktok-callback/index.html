@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Returning to Ardor Social Studio</title>
+<style>body{font-family:system-ui,sans-serif;max-width:36rem;margin:4rem auto;padding:0 1rem;color:#222;background:#fff}</style>
+</head>
+<body>
+<p>Returning you to Ardor Social Studio…</p>
+<noscript><p>JavaScript is needed to finish connecting TikTok. Turn it on and try again.</p></noscript>
+<script>
+  // TikTok won't accept a port in a redirect URL, so its sign-in comes back here first.
+  // This page only forwards the one-time code to the app running on the staff member's own computer.
+  // It stores and sends nothing anywhere else.
+  location.replace("https://localhost:8443/api/oauth/tiktok-business/callback" + location.search);
+</script>
+</body>
+</html>
